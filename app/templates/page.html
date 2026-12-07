@@ -1,37 +1,6 @@
 {% extends "base.html" %}{% from "components/cards.html" import card, filters %}
 {% block body %}
-{% if not key %}
-<section class="hero"><div><p class="eyebrow"><i></i> Portfólio pessoal</p><h1>Miguel<br><em>Galvão.</em></h1>
-<p class="role">{{ profile.role }}.</p><p class="intro">{{ profile.intro }}</p><div class="links"><a class="button" href="/projetos/">Ver projetos <span aria-hidden="true">↗</span></a><a class="under" href="/curriculo/">Meu currículo <span aria-hidden="true">→</span></a></div></div>
-<figure class="plate"><div class="engraving"><img src="/assets/images/relief.webp" alt="Gravura de um relevo imaginário sob um sol hachurado" width="1000" height="780"><span class="signature" aria-hidden="true">Mg.</span></div><figcaption><span>Fig. 01</span> Estudo de relevo digital</figcaption></figure></section>
-<section class="band"><div class="section-head"><h2>Projetos selecionados</h2><a class="under" href="/projetos/">Ver todos →</a></div><div class="cards">{% for p in projects[:2] %}{{ card(p) }}{% endfor %}</div></section>
-<div class="twocol band"><section><h2>Áreas de estudo</h2><ul class="tags">{% for i in profile.interests %}<li>{{ i }}</li>{% endfor %}</ul></section><section><h2>Formação</h2><p>{{ profile.education[0].title }} · {{ profile.education[0].institution }}</p><a href="/formacao/">Conhecer a formação →</a></section></div>
-{% if articles %}<section><h2>Publicações recentes</h2>{% for a in (articles|sort(attribute='date', reverse=true))[:3] %}<a href="/artigos/{{ a.slug }}/">{{ a.title }}</a>{% endfor %}</section>{% endif %}
-<section class="band"><h2>Vamos conversar?</h2><p>{{ profile.goal }}</p><a class="under" href="/contato/">Entrar em contato →</a></section>
-{% else %}
-<div class="page-head"><h1>{{ title }}</h1><p>{{ description }}</p></div>
-{% if key in ['projetos','dashboards'] %}
-{% if key=='projetos' %}{{ filters(projects,'Buscar projeto') }}{% endif %}
-<div class="cards">{% for p in projects if key=='projetos' or p.dashboard %}{{ card(p) }}{% endfor %}</div>
-{% elif key=='projetos-item' %}
-<div class="case"><article class="prose">{{ body }}<h2>Minha participação</h2><p>{{ item.role }}</p><h2>Créditos</h2><p>{{ item.credit }}</p></article><aside><figure><img class="case-image" src="/assets/images/{{ item.art }}.webp" alt="Composição gráfica para {{ title }}"><figcaption>Ilustração editorial do estudo</figcaption></figure><dl>{% for k,v in [('Natureza',item.kind),('Status',item.status),('Registro público',item.period),('Tecnologias do projeto',item.tech|join(', '))] %}<dt>{{ k }}</dt><dd>{{ v }}</dd>{% endfor %}</dl><a class="under" href="{{ repo_url(item.repo) }}">Consultar repositório ↗</a>{% set meta=cached(item.repo) %}{% if meta.get('updated_at') %}<p>Atualização no GitHub · {{ meta.updated_at[:10] }}</p>{% endif %}</aside></div>
-{% elif key=='sobre' %}
-<article class="prose"><p>{{ profile.bio }}</p><h2>O que me orienta</h2><p>Curiosidade, crédito a quem ensina e cuidado com as fontes orientam a forma como apresento meus estudos.</p><p>{{ profile.goal }}</p><h2>Percurso</h2><ul>{% for p in projects|reverse %}<li>{{ p.period }} · <a href="/projetos/{{ p.slug }}/">{{ p.title }}</a></li>{% endfor %}</ul><h2>Conhecimentos e interesses</h2>{% for group,items in skills.items() if items %}<h3>{{ group }}</h3><p>{{ items|join(' · ') }}</p>{% endfor %}<h2>Bloco Paralelo</h2><p>{{ profile.association }}</p></article>
-{% elif key=='formacao' %}
-{{ filters([], 'Buscar formação') }}{% for e in profile.education %}<article class="record" data-entry><p class="meta">{{ e.type }}</p><h2>{{ e.title }}</h2><p>{{ e.institution }}</p></article>{% endfor %}
-{% elif key=='laboratorio' %}
-{% for e in lab %}<article class="record"><p class="meta">{{ e.type }} / {{ e.period }}</p><h2>{{ e.title }}</h2><p>{{ e.description }}</p><a href="{{ repo_url(e.repo) }}">Abrir exercício ↗</a></article>{% endfor %}
-{% elif key=='artigos' %}
-{% if articles %}{{ filters(articles,'Buscar publicação ou categoria') }}{% for a in articles|sort(attribute='date',reverse=true) %}<article data-entry><p>{{ a.category }} · {{ a.date }}</p><h2><a href="/artigos/{{ a.slug }}/">{{ a.title }}</a></h2><p>{{ a.description }}</p></article>{% endfor %}{% else %}<section class="record"><h2>A primeira publicação ainda está por vir.</h2><p>Enquanto isso, os estudos de caso registram o que já está documentado.</p><a href="/projetos/">Ler os estudos de caso →</a></section>{% endif %}<p><a href="/rss.xml">Acompanhar por RSS</a></p>
-{% elif key=='artigos-item' %}<article class="prose"><p>{{ item.category }} · {{ item.date }}</p>{{ body }}</article>
-{% elif key=='now' %}<article class="prose"><p class="meta">Atualizado em <time datetime="{{ profile.updated }}">{{ profile.updated.split('-')|reverse|join('/') }}</time></p><p>{{ profile.now }}</p><a href="/laboratorio/">Visitar o laboratório →</a></article>
-{% elif key=='curriculo' %}
-<article class="prose resume"><h2>{{ profile.full_name }}</h2><p>{{ profile.role }}.</p><p>{{ profile.goal }}</p><h3>Formação</h3>{% for e in profile.education %}<p>{{ e.title }} · {{ e.institution }}</p>{% endfor %}<h3>Projetos</h3>{% for p in projects %}<p><a href="/projetos/{{ p.slug }}/">{{ p.title }}</a> · {{ p.role }}</p>{% endfor %}<h3>Perfis profissionais</h3><p><a href="{{ profile.github }}">{{ profile.github }}</a><br><a href="{{ profile.linkedin }}">{{ profile.linkedin }}</a></p><button id="print" hidden>Imprimir currículo</button></article>
-{% elif key=='contato' %}
-<div class="prose"><p>{{ profile.goal }}</p><div class="contact-links"><a href="{{ profile.linkedin }}">Conversar pelo LinkedIn ↗</a><a href="{{ profile.github }}">Conhecer meu GitHub ↗</a></div>{% if profile.email %}<p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a> <button data-copy="{{ profile.email }}" hidden>Copiar e-mail</button></p><p role="status" id="copy-status"></p>{% endif %}</div>
-{% elif key=='privacidade' %}
-<article class="prose"><h2>Ao visitar o portfólio</h2><p>As páginas, fontes e imagens são servidas pela própria hospedagem. A busca acontece no navegador. O site não usa cookies, formulários nem ferramentas de análise de tráfego.</p><h2>Preferência de aparência</h2><p>A escolha de tema é salva no armazenamento local do navegador. Ela pode ser apagada nas configurações de dados deste site.</p><h2>Hospedagem e links</h2><p>O provedor recebe dados técnicos necessários para responder às requisições, como endereço IP e página solicitada. Ao seguir um link para o GitHub ou LinkedIn, passam a valer as práticas do serviço visitado.</p></article>
-{% elif key=='busca' %}{{ filters([], 'Buscar no portfólio') }}<div class="results">{% for r in index if r.key!='busca' %}<article data-entry><h2><a href="{{ r.path }}">{{ r.title }}</a></h2><p>{{ r.description }}</p></article>{% endfor %}</div>
-{% elif key=='404' %}<p><a class="button" href="/">Voltar ao início →</a> <a class="under" href="/busca/">Pesquisar no portfólio</a></p>
+{% if key %}<div class="page-head"><h1>{{ title }}</h1><p>{{ description }}</p></div>
 {% endif %}
-{% endif %}{% endblock %}
+{% include 'pages/' ~ (key or 'inicio') ~ '.html' %}
+{% endblock %}

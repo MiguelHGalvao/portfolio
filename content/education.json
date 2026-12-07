@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Fábrica de Programadores",
+    "institution": "SENAI SP",
+    "type": "Formação profissional",
+    "detail": "Formação em programação, lógica e resolução de problemas.",
+    "source": "MiguelHGalvao"
+  },
+  {
+    "title": "Programação em Inteligência Artificial Generativa",
+    "institution": "SENAI",
+    "type": "Estudo orientado",
+    "detail": "Curso de férias de 40 horas. O material público registra notebooks de estudo e aulas com o instrutor Johnny.",
+    "source": "programacao-ia-generativa"
+  },
+  {
+    "title": "Power BI",
+    "institution": "SENAI SP",
+    "type": "Estudo orientado",
+    "detail": "Acervo de bases de dados do curso para estudos de visualização.",
+    "source": "curso-power-bi-senai"
+  }
+]

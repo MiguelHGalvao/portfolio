@@ -1,24 +1,12 @@
 [
-  [
-    "",
-    "Início",
-    "Portfólio de estudos, projetos e formação de Miguel Galvão."
-  ],
+  ["", "Início", "Portfólio de estudos, projetos e formação de Miguel Galvão."],
   [
     "sobre",
     "Sobre",
     "Minha trajetória, áreas de estudo e objetivos profissionais."
   ],
-  [
-    "projetos",
-    "Projetos",
-    "Estudos de caso com código, contexto e créditos."
-  ],
-  [
-    "formacao",
-    "Formação",
-    "Minha formação em programação no SENAI SP."
-  ],
+  ["projetos", "Projetos", "Estudos de caso com código, contexto e créditos."],
+  ["formacao", "Formação", "Minha formação em programação no SENAI SP."],
   [
     "laboratorio",
     "Laboratório",
@@ -29,11 +17,7 @@
     "Artigos",
     "Publicações e reflexões sobre programação e análise de dados."
   ],
-  [
-    "now",
-    "Agora",
-    "Estudos e objetivos que ocupam minha atenção agora."
-  ],
+  ["now", "Agora", "Estudos e objetivos que ocupam minha atenção agora."],
   [
     "curriculo",
     "Currículo",
@@ -49,19 +33,7 @@
     "Privacidade",
     "Armazenamento local, hospedagem e links externos."
   ],
-  [
-    "dashboards",
-    "Dashboards",
-    "Galeria de estudos de visualização de dados."
-  ],
-  [
-    "busca",
-    "Busca",
-    "Encontre páginas, estudos de caso e publicações."
-  ],
-  [
-    "404",
-    "Página não encontrada",
-    "O endereço solicitado não está disponível."
-  ]
+  ["dashboards", "Dashboards", "Galeria de estudos de visualização de dados."],
+  ["busca", "Busca", "Encontre páginas, estudos de caso e publicações."],
+  ["404", "Página não encontrada", "O endereço solicitado não está disponível."]
 ]

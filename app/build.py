@@ -1,11 +1,14 @@
 """python -m app.build [--production]. O preview é o padrão."""
 
 import argparse
+import os
+import re
 import shutil
 import tempfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
-from datetime import date
+from datetime import UTC, date, datetime
+from email.utils import format_datetime
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
@@ -26,14 +29,25 @@ def build(out, production=False):
     profile = read("profile")
     public_url(profile["github"], "github.com")
     public_url(profile["linkedin"], "www.linkedin.com")
+    if profile.get("email") and not re.fullmatch(
+        r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", profile["email"]
+    ):
+        raise ValueError("E-mail de contato inválido")
     skills = read("skills")
-    if tuple(skills) != CLASSES:
+    if set(skills) != set(CLASSES) or any(
+        not isinstance(values, list) for values in skills.values()
+    ):
         raise ValueError("Classificação de competências inválida")
     projects = entries("projects")
-    articles = [a for a in entries("articles") if a["published"]]
+    articles = [a for a in entries("articles") if a["published"] is True]
     pages = read("pages")
+    beacon = os.getenv("CF_ANALYTICS_SITE_ID", "") if production else ""
+    if beacon and not re.fullmatch("[0-9a-f]{32}", beacon):
+        raise ValueError("Identificador público de analytics inválido")
     routes = []
     for key, title, description in pages:
+        if key and (not re.fullmatch(r"[a-z0-9-]+", key) or any(r["key"] == key for r in routes)):
+            raise ValueError("Rota inválida ou duplicada")
         path = "/404.html" if key == "404" else (f"/{key}/" if key else "/")
         routes.append(dict(path=path, key=key, title=title, description=description))
     for group, items, folder in (
@@ -62,7 +76,9 @@ def build(out, production=False):
         undefined=StrictUndefined,
     )
     env.globals.update(
+        beacon=beacon,
         profile=profile,
+        education=read("education"),
         projects=projects,
         articles=articles,
         skills=skills,
@@ -83,16 +99,10 @@ def build(out, production=False):
             if route["key"] != "404":
                 dest = dest / "index.html"
             dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text(
-                env.get_template("page.html").render(**route), encoding="utf-8"
-            )
-        sitemap = ET.Element(
-            "urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        )
+            dest.write_text(env.get_template("page.html").render(**route), encoding="utf-8")
+        sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
         for route in index:
-            ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = (
-                DOMAIN + route["path"]
-            )
+            ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = DOMAIN + route["path"]
         ET.ElementTree(sitemap).write(
             target / "sitemap.xml", encoding="utf-8", xml_declaration=True
         )
@@ -109,32 +119,36 @@ def build(out, production=False):
             node = ET.SubElement(channel, "item")
             url = DOMAIN + "/artigos/" + article["slug"] + "/"
             for tag, val in {
+                "pubDate": format_datetime(
+                    datetime.fromisoformat(article["date"]).replace(tzinfo=UTC)
+                ),
                 "title": article["title"],
                 "description": article["description"],
                 "link": url,
                 "guid": url,
             }.items():
                 ET.SubElement(node, tag).text = val
-        ET.ElementTree(rss).write(
-            target / "rss.xml", encoding="utf-8", xml_declaration=True
-        )
+        ET.ElementTree(rss).write(target / "rss.xml", encoding="utf-8", xml_declaration=True)
         (target / "robots.txt").write_text(
             "User-agent: *\n"
             + (
-                "Allow: /\nSitemap: " + DOMAIN + "/sitemap.xml\n"
-                if production
-                else "Disallow: /\n"
+                "Allow: /\nSitemap: " + DOMAIN + "/sitemap.xml\n" if production else "Disallow: /\n"
             ),
             encoding="utf-8",
         )
         headers = (ROOT / "config/headers.txt").read_text(encoding="utf-8")
+        if beacon:
+            headers = headers.replace(
+                "script-src 'self'", "script-src 'self' https://static.cloudflareinsights.com"
+            )
+            headers = headers.replace(
+                "connect-src 'self'", "connect-src 'self' https://cloudflareinsights.com"
+            )
         if not production:
             headers += "  X-Robots-Tag: noindex, nofollow\n"
         (target / "_headers").write_text(headers, encoding="utf-8")
         (target / ".nojekyll").touch()
-        files = sorted(
-            p.relative_to(target).as_posix() for p in target.rglob("*") if p.is_file()
-        )
+        files = sorted(p.relative_to(target).as_posix() for p in target.rglob("*") if p.is_file())
         for name in files:
             dest = out / name
             dest.parent.mkdir(parents=True, exist_ok=True)

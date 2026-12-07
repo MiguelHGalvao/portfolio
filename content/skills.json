@@ -1,17 +1,7 @@
 {
   "Conhecimento prático": [],
-  "Em aprendizado": [
-    "Programação",
-    "Análise de dados"
-  ],
-  "Formação acadêmica ou profissional": [
-    "Programação no SENAI SP"
-  ],
-  "Experiência em projetos": [
-    "Python e Pandas no dashboard musical"
-  ],
-  "Interesse futuro": [
-    "Inteligência artificial",
-    "Business Intelligence"
-  ]
+  "Em aprendizado": ["Programação", "Análise de dados"],
+  "Formação acadêmica ou profissional": ["Programação no SENAI SP"],
+  "Experiência em projetos": ["Python e Pandas no dashboard musical"],
+  "Interesse futuro": ["Inteligência artificial", "Business Intelligence"]
 }

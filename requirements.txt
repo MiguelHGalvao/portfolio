@@ -1,4 +1,4 @@
 Jinja2==3.1.6
-MarkupSafe==3.0.3
-markdown-it-py==4.0.0
+markdown-it-py==4.3.0
+MarkupSafe==3.0.4
 mdurl==0.1.2

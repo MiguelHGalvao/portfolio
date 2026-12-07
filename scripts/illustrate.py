@@ -28,9 +28,7 @@ for i in range(200):
         y = 463 + 430 * t - (1 - 0.28 * t) * ridge + wave + 25 * math.sin(7 * t + 4 * a)
         points.append((x, y))
     draw.polygon([*points, (w, h + 100), (-4, h + 100)], fill="#203f36")
-    draw.line(
-        points, fill=tuple(int(v * (1 - 0.28 * t)) for v in (203, 211, 171)), width=2
-    )
+    draw.line(points, fill=tuple(int(v * (1 - 0.28 * t)) for v in (203, 211, 171)), width=2)
 for _ in range(65000):
     x, y = rng.randrange(w), rng.randrange(h)
     rgb = img.getpixel((x, y))
@@ -46,3 +44,21 @@ for r in range(330, 0, -1):
 d.ellipse((470, 195, 660, 385), fill="#bc7754")
 d.ellipse((554, 279, 576, 301), fill="#ded0b0")
 img.save(OUT / "music.webp", quality=86)
+
+# Batimetria imaginada, desenhada em linhas de igual profundidade.
+img = Image.new("RGB", (900, 520), "#253d50")
+d = ImageDraw.Draw(img)
+for x in range(0, 900, 48):
+    d.line((x, 0, x, 520), fill="#314d5d")
+for y in range(0, 520, 48):
+    d.line((0, y, 900, y), fill="#314d5d")
+for k in range(55):
+    size = 32 + k * 6
+    pts = []
+    for n in range(361):
+        a = math.radians(n)
+        r = size * (1 + 0.16 * math.cos(3 * a + 0.2) + 0.10 * math.sin(5 * a + size / 120))
+        x, y = r * math.cos(a), 0.58 * r * math.sin(a)
+        pts.append((510 + x * 0.91 + y * 0.42, 270 - x * 0.42 + y * 0.91))
+    d.line(pts, fill="#c4c8ac" if k % 5 == 0 else "#829f9c", width=2)
+img.save(OUT / "ocean.webp", quality=86)

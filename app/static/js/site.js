@@ -1,12 +1,21 @@
-const one = selector => document.querySelector(selector);
-const normalize = text => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+const one = (selector) => document.querySelector(selector);
+const normalize = (text) =>
+  text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
 const theme = one("#theme");
 theme.hidden = false;
 theme.addEventListener("click", () => {
   const root = document.documentElement;
-  const current = root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const current =
+    root.dataset.theme ||
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   root.dataset.theme = current === "light" ? "dark" : "light";
-  try { localStorage.setItem("appearance", root.dataset.theme); } catch {}
+  try {
+    localStorage.setItem("appearance", root.dataset.theme);
+  } catch {}
 });
 const narrow = matchMedia("(max-width:780px)");
 const menu = one("#menu");
@@ -17,9 +26,15 @@ function menuState(open) {
 }
 menuState(false);
 narrow.addEventListener("change", () => menuState(false));
-menu.addEventListener("click", () => menuState(menu.getAttribute("aria-expanded") !== "true"));
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && narrow.matches && menu.getAttribute("aria-expanded") === "true") {
+menu.addEventListener("click", () =>
+  menuState(menu.getAttribute("aria-expanded") !== "true"),
+);
+document.addEventListener("keydown", (event) => {
+  if (
+    event.key === "Escape" &&
+    narrow.matches &&
+    menu.getAttribute("aria-expanded") === "true"
+  ) {
     menuState(false);
     menu.focus();
   }
@@ -32,11 +47,16 @@ if (tools) {
     const query = normalize(one("[data-query]").value);
     let count = 0;
     for (const entry of entries) {
-      const matches = [...tools.querySelectorAll("select")].every(select => !select.value || entry.dataset[select.dataset.field] === select.value);
+      const matches = [...tools.querySelectorAll("select")].every(
+        (select) =>
+          !select.value || entry.dataset[select.dataset.field] === select.value,
+      );
       entry.hidden = !matches || !normalize(entry.textContent).includes(query);
       if (!entry.hidden) count++;
     }
-    one("[data-count]").textContent = count ? count + (count === 1 ? " resultado" : " resultados") : "Nenhum resultado. Tente outro termo.";
+    one("[data-count]").textContent = count
+      ? count + (count === 1 ? " resultado" : " resultados")
+      : "Nenhum resultado. Tente outro termo.";
   }
   tools.addEventListener("input", filter);
   tools.addEventListener("change", filter);
@@ -48,10 +68,14 @@ if (typeof finder.showModal === "function") {
   function search() {
     let count = 0;
     for (const li of finder.querySelectorAll("li")) {
-      li.hidden = !normalize(li.textContent + " " + li.dataset.text).includes(normalize(query.value));
+      li.hidden = !normalize(li.textContent + " " + li.dataset.text).includes(
+        normalize(query.value),
+      );
       if (!li.hidden) count++;
     }
-    one("#quick-status").textContent = count ? count + " resultados" : "Nenhum resultado.";
+    one("#quick-status").textContent = count
+      ? count + " resultados"
+      : "Nenhum resultado.";
   }
   function openFinder(event) {
     event.preventDefault();
@@ -61,8 +85,15 @@ if (typeof finder.showModal === "function") {
     query.focus();
   }
   one("#open-search").addEventListener("click", openFinder);
-  document.addEventListener("keydown", event => {
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") openFinder(event);
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k")
+      openFinder(event);
+  });
+  finder.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.preventDefault();
+      finder.close();
+    }
   });
   query.addEventListener("input", search);
   one("#close-search").addEventListener("click", () => finder.close());
@@ -80,7 +111,8 @@ if (copy && navigator.clipboard) {
       await navigator.clipboard.writeText(copy.dataset.copy);
       one("#copy-status").textContent = "Endereço copiado.";
     } catch {
-      one("#copy-status").textContent = "Selecione o endereço acima e copie pelo menu do navegador.";
+      one("#copy-status").textContent =
+        "Selecione o endereço acima e copie pelo menu do navegador.";
     }
   });
 }

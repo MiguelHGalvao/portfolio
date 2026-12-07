@@ -6,6 +6,6 @@
 {% endmacro %}
 {% macro filters(items, search_label) %}
 <div class="filters" data-tools hidden><label>{{ search_label }}<input type="search" data-query placeholder="Digite para filtrar"></label>
-{% for field,label in [('area','Área'),('status','Status')] %}{% if items and field in items[0] %}<label>{{ label }}<select data-field="{{ field }}"><option value="">Todas as opções</option>{% for value in items|map(attribute=field)|unique %}<option>{{ value }}</option>{% endfor %}</select></label>{% endif %}{% endfor %}
+{% for field,label in [('area','Área'),('status','Status')] %}{% if items and field in items[0] %}<label>{{ label }}<select aria-label="{{ label }}" data-field="{{ field }}"><option value="">Todas as opções</option>{% for value in items|map(attribute=field)|unique %}<option>{{ value }}</option>{% endfor %}</select></label>{% endif %}{% endfor %}
 <span role="status" data-count></span></div>
 {% endmacro %}

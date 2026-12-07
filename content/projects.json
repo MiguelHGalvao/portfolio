@@ -18,7 +18,21 @@
     "art": "music",
     "dashboard": true,
     "role": "Implementei o dashboard proposto pelo professor Mateus de Sousa como atividade prática.",
-    "credit": "Proposta didática de Mateus de Sousa. Implementação creditada a Miguel Henrique no README do projeto."
+    "credit": "Proposta didática de Mateus de Sousa. Implementação creditada a Miguel Henrique no README do projeto.",
+    "indicators": [
+      {
+        "name": "Músicas",
+        "method": "Contagem das linhas no recorte de artista selecionado."
+      },
+      {
+        "name": "Visualizações",
+        "method": "Soma do campo Views do YouTube."
+      },
+      {
+        "name": "Reproduções",
+        "method": "Soma do campo Stream do Spotify."
+      }
+    ]
   },
   {
     "slug": "oceanic-clarity",
@@ -37,7 +51,7 @@
       "JSON",
       "Python"
     ],
-    "art": "relief",
+    "art": "ocean",
     "dashboard": false,
     "role": "Coordenei a parte técnica e implementei o aplicativo web. Na pesquisa em grupo, minha área foi economia.",
     "credit": "Pesquisa e conteúdo da equipe CIARTEC 2026. O README do projeto registra as contribuições por área e as fontes cartográficas."

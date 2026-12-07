@@ -15,4 +15,5 @@
 {% block body %}{% endblock %}</main>
 <footer><div class="wrap"><a class="brand" href="/">Miguel Galvão</a><nav aria-label="Rodapé">{% for r in index if r.key and not r.key.endswith('-item') %}<a href="{{ r.path }}">{{ r.title }}</a>{% endfor %}</nav></div></footer>
 <dialog id="finder" aria-labelledby="finder-title"><div class="section-head"><h2 id="finder-title">Pesquisar</h2><button id="close-search" aria-label="Fechar busca">Fechar</button></div><label>Páginas, projetos e artigos<input type="search" id="quick-query"></label><p id="quick-status" role="status"></p><ul id="quick-links">{% for r in index %}<li data-text="{{ r.description }}"><a href="{{ r.path }}">{{ r.title }}</a></li>{% endfor %}</ul></dialog>
+{% if beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{ {"token":beacon}|tojson }}'></script>{% endif %}
 </body></html>
