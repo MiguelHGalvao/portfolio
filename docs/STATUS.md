@@ -27,3 +27,5 @@
 Conectar a hospedagem gratuita, gerar e verificar um preview remoto. Conferir DNS no provedor autoritativo, e-mail, HTTPS, redirecionamento www, cache, HTTP 404 e retorno à versão anterior. Obter aprovação explícita antes de merge e DNS. O fallback de GitHub Pages pressupõe domínio na raiz. Nenhum serviço pago foi contratado.
 
 As capturas locais ficam em .cache/screenshots. O CI também está configurado para preservá-las como artefato. A homologação com leitor de tela e a política efetiva de cabeçalhos do provedor ainda precisam de revisão. Consulte DEPLOYMENT.md para o corte e o rollback.
+
+A branch de desenvolvimento foi enviada ao GitHub. O primeiro job identificou que o runner Ubuntu 26.04 não oferece o Python 3.14.5 no setup-python. O workflow agora usa Ubuntu 24.04, disponível no manifesto oficial dessa versão. Os checks e artefatos de cada revisão ficam no [histórico de homologação](https://github.com/MiguelHGalvao/portfolio/actions/workflows/verify.yml?query=branch%3Afeature%2Fportfolio-v2).
