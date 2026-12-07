@@ -7,7 +7,7 @@
 | Área | Estado observado |
 |---|---|
 | Histórico | feature/portfolio-v2 parte de 99ede45. O index na raiz e a main preservam o legado. |
-| Conteúdo | YouTube & Spotify e Oceanic Clarity com participação e créditos. Laboratório com Brasileirão e CodeForge AI. Três registros de formação. |
+| Conteúdo | YouTube & Spotify e Oceanic Clarity com participação e créditos. Laboratório com Brasileirão e CodeForge AI. Três registros de formação com carga horária e conclusão confirmadas. |
 | Integrações | GitHub testado com os dois repositórios, cache local e fallback. RSS, busca, paleta, galeria e currículo A4 disponíveis. Analytics opt-in exclusivo de produção. |
 | Interface | Revisão em Edge a 390×844, 768×1024 e 1440×900, temas e modo sem JavaScript. Verificação adicional de largura em 320 px e impressão. |
 | Verificação | 12 testes Pytest passaram localmente. Incluem navegação, teclado, Markdown restrito, links internos, SEO, ciclo de publicação de artigos, XML e fallback de cache. |
@@ -18,7 +18,7 @@
 
 - Confirmar textos pessoais, participação independente, orientação, colaboração e uso de IA. A reconstrução deste portfólio teve assistência de IA. Não foi atribuída a Miguel como demonstração de domínio autônomo do stack.
 - Validar e-mail profissional, foto, PDF de currículo e artigos antes de publicação. O contato atual usa GitHub e LinkedIn.
-- Fornecer registro da carga de 220 h, datas e certificados minimizados. Validar os demais módulos e evitar dupla contagem. As 40 h de IA provêm do README específico.
+- Formação principal confirmada diretamente por Miguel: Python/Fábrica de Programadores (260 h), IA Generativa independente (40 h) e Power BI (32 h), total de 332 h. Conferir datas exatas e certificados antes de publicar documentos. Excluir FGV e IFRS; certificados complementares relevantes ainda aguardam conferência.
 - Para SSP-SP, confirmar onde está o relatório, quais imagens podem ser publicadas, os indicadores e os papéis de Mateus De Sousa, Fernando Figaro e Johnny. O repositório de Power BI consultado não comprova esses itens.
 - Revisar a seleção do inventário em AUDIT.md. Obter autorização específica para materiais de terceiros e projetos comerciais.
 
@@ -29,3 +29,7 @@ Conectar a hospedagem gratuita, gerar e verificar um preview remoto. Conferir DN
 As capturas locais ficam em .cache/screenshots. O CI também está configurado para preservá-las como artefato. A homologação com leitor de tela e a política efetiva de cabeçalhos do provedor ainda precisam de revisão. Consulte DEPLOYMENT.md para o corte e o rollback.
 
 A branch de desenvolvimento foi enviada ao GitHub. O primeiro job identificou que o runner Ubuntu 26.04 não oferece o Python 3.14.5 no setup-python. O workflow agora usa Ubuntu 24.04, disponível no manifesto oficial dessa versão. Os checks e artefatos de cada revisão ficam no [histórico de homologação](https://github.com/MiguelHGalvao/portfolio/actions/workflows/verify.yml?query=branch%3Afeature%2Fportfolio-v2).
+
+## Atualização editorial
+
+Miguel autoavaliou 22 competências em 07/12/2026: 3 avançadas, 5 intermediárias, 9 básicas e 5 desconhecidas. Os níveis são autodeclarados; não incluir HTML5, CSS3, JavaScript, DAX ou Linux/Bash como competências pessoais. A próxima execução de CI deve validar esta atualização; os 12 testes anteriores referem-se ao checkpoint anterior.

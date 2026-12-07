@@ -1,23 +1,26 @@
 [
   {
-    "title": "Fábrica de Programadores",
+    "title": "Programação em Python — Fábrica de Programadores",
     "institution": "SENAI SP",
-    "type": "Formação profissional",
-    "detail": "Formação em programação, lógica e resolução de problemas.",
-    "source": "MiguelHGalvao"
+    "type": "Formação concluída",
+    "detail": "Formação concluída em 2026, com 260 horas de programação, lógica e resolução de problemas.",
+    "source": "MiguelHGalvao",
+    "hours": 260
   },
   {
     "title": "Programação em Inteligência Artificial Generativa",
     "institution": "SENAI",
-    "type": "Estudo orientado",
-    "detail": "Curso de férias de 40 horas. O material público registra notebooks de estudo e aulas com o instrutor Johnny.",
-    "source": "programacao-ia-generativa"
+    "type": "Formação concluída",
+    "detail": "Curso independente concluído em 2026, com 40 horas de inteligência artificial generativa.",
+    "source": "programacao-ia-generativa",
+    "hours": 40
   },
   {
     "title": "Power BI",
     "institution": "SENAI SP",
-    "type": "Estudo orientado",
-    "detail": "Acervo de bases de dados do curso para estudos de visualização.",
-    "source": "curso-power-bi-senai"
+    "type": "Formação concluída",
+    "detail": "Curso concluído em 2026, com 32 horas de Business Intelligence e visualização de dados.",
+    "source": "curso-power-bi-senai",
+    "hours": 32
   }
 ]

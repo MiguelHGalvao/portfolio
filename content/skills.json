@@ -1,7 +1,32 @@
 {
-  "Conhecimento prático": [],
-  "Em aprendizado": ["Programação", "Análise de dados"],
-  "Formação acadêmica ou profissional": ["Programação no SENAI SP"],
-  "Experiência em projetos": ["Python e Pandas no dashboard musical"],
-  "Interesse futuro": ["Inteligência artificial", "Business Intelligence"]
+  "Conhecimento prático": [
+    "Python — avançado",
+    "Streamlit — avançado",
+    "Power Query — avançado",
+    "Lógica de programação — intermediário",
+    "Pandas — intermediário",
+    "SQL — intermediário",
+    "Power BI — intermediário",
+    "Supabase — intermediário"
+  ],
+  "Em aprendizado": [
+    "Excel — básico",
+    "Inteligência artificial generativa — básico",
+    "NumPy — básico",
+    "Flask — básico",
+    "Git — básico",
+    "GitHub — básico",
+    "VS Code — básico",
+    "APIs REST — básico",
+    "GitHub Actions — básico"
+  ],
+  "Formação acadêmica ou profissional": [
+    "Programação em Python — SENAI SP (260 h)",
+    "Inteligência Artificial Generativa — SENAI (40 h)",
+    "Power BI — SENAI SP (32 h)"
+  ],
+  "Experiência em projetos": [
+    "Python, Pandas e Streamlit no dashboard musical"
+  ],
+  "Interesse futuro": []
 }
