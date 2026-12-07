@@ -1,0 +1,45 @@
+[
+  {
+    "slug": "dashboard-musical",
+    "title": "YouTube & Spotify",
+    "subtitle": "Um catálogo, duas plataformas",
+    "description": "Uma leitura de músicas, artistas e álbuns a partir de visualizações no YouTube e reproduções no Spotify.",
+    "area": "Análise de dados",
+    "status": "Atividade documentada",
+    "kind": "Projeto orientado",
+    "period": "Novembro de 2026",
+    "repo": "Projeto_14_Dashboard_Youtube_Spotify",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Streamlit",
+      "Parquet"
+    ],
+    "art": "music",
+    "dashboard": true,
+    "role": "Implementei o dashboard proposto pelo professor Mateus de Sousa como atividade prática.",
+    "credit": "Proposta didática de Mateus de Sousa. Implementação creditada a Miguel Henrique no README do projeto."
+  },
+  {
+    "slug": "oceanic-clarity",
+    "title": "Oceanic Clarity",
+    "subtitle": "Oceania no CIARTEC 2026",
+    "description": "Mapa, pesquisa e simulação aproximam clima e desigualdade em uma experiência educativa sobre a Nova Zelândia.",
+    "area": "Desenvolvimento web",
+    "status": "Atividade documentada",
+    "kind": "Projeto acadêmico colaborativo",
+    "period": "Outubro de 2026",
+    "repo": "projeto-ciartec-2026",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "JSON",
+      "Python"
+    ],
+    "art": "relief",
+    "dashboard": false,
+    "role": "Coordenei a parte técnica e implementei o aplicativo web. Na pesquisa em grupo, minha área foi economia.",
+    "credit": "Pesquisa e conteúdo da equipe CIARTEC 2026. O README do projeto registra as contribuições por área e as fontes cartográficas."
+  }
+]

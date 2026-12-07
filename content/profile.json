@@ -1,0 +1,27 @@
+{
+  "name": "Miguel Galvão",
+  "full_name": "Miguel Henrique da Silva Galvão",
+  "role": "Estudante de programação e análise de dados",
+  "intro": "Exploro como o código e os dados ajudam a entender o mundo. Aqui reúno projetos, experimentos e aprendizados da minha formação.",
+  "github": "https://github.com/MiguelHGalvao",
+  "linkedin": "https://www.linkedin.com/in/miguelhenriquegalvao/",
+  "email": null,
+  "updated": "2026-12-07",
+  "now": "Estou organizando meus estudos de programação e análise de dados e revisitando os projetos da minha formação no SENAI SP.",
+  "bio": "Minha trajetória em programação passa pelo SENAI SP. Gosto de começar com uma pergunta concreta e descobrir o que um programa ou uma tabela pode ajudar a responder.",
+  "goal": "Busco uma primeira oportunidade para continuar aprendendo e contribuir em projetos de programação e análise de dados.",
+  "association": "A Bloco Paralelo é uma organização associada a projetos da minha trajetória.",
+  "interests": [
+    "Python",
+    "Análise de dados",
+    "Business Intelligence",
+    "Inteligência artificial"
+  ],
+  "education": [
+    {
+      "title": "Formação em programação",
+      "institution": "SENAI SP",
+      "type": "Formação profissional"
+    }
+  ]
+}

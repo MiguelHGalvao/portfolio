@@ -1,13 +1,14 @@
-# Logs
+# Local tools and generated artifacts
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+.cache/
+.env*
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# OS Files
-.DS_Store
-Thumbs.db
-
-# Editor
+*.bak
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
