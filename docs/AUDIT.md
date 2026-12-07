@@ -16,11 +16,16 @@ Inspeção pela API GitHub da conta MiguelHGalvao, árvores, README e revisão m
 |chatte|3162731|Chat Streamlit e histórico JSON. Participação individual a validar.|
 |finance-dashbord|df90116|Projeto educacional com testes e provedores externos. Validar participação.|
 |startup-tycoon|6c8de45|Jogo Pygame com documentação e artefatos temporários versionados. Validar autoria e licenças.|
-|projeto-ciartec-2026|84bfe0b|Material educativo sobre Oceania, mapa e quiz. Validar equipe e autorização das imagens.|
-|codeforge_ai|c0061a3|Assistente didático com Groq. Validar participação e créditos.|
+|projeto-ciartec-2026|84bfe0b|O README credita a Miguel coordenação técnica, implementação web e pesquisa de economia. Selecionado com crédito coletivo e ilustração própria.|
+|codeforge_ai|c0061a3|Assistente didático com Groq. README credita desenvolvimento a Miguel Henrique e Mateus Sousa. Selecionado como estudo no laboratório.|
 
 No inventário pessoal havia também exercícios de Pandas, lógica e IA. A consulta pública à organização BlocoParalelo retornou apenas .github. Evolua e Encanto Moda Íntima exigem confirmação de visibilidade e autorização. Não foram coletados dados privados.
 
 ## Evidência pessoal
 
 A identificação, o objetivo profissional, a formação em programação no SENAI SP e os interesses vêm diretamente do briefing do proprietário. Não há certificados no checkout inicial. Validar carga horária, módulos, datas, e-mail, fotografia e currículo PDF. Para SSP-SP, confirmar o relatório, a permissão de reprodução e os papéis dos professores Mateus De Sousa, Fernando Figaro e Johnny. Confirmar colaboração e uso de IA projeto a projeto.
+
+
+O README público do perfil confirma a Fábrica de Programadores no SENAI SP. O README de programacao-ia-generativa informa curso de férias de 40 horas e instrutor Johnny. O perfil também registra cursos de Power BI e Excel. Na página de formação entram o programa, o curso de IA e o estudo de Power BI com seus registros públicos. A carga de 220 horas continua pendente. O crédito a Johnny no curso de IA não comprova sua participação no relatório SSP-SP.
+
+Fontes de formação: [perfil público](https://github.com/MiguelHGalvao/MiguelHGalvao), [material de IA](https://github.com/MiguelHGalvao/programacao-ia-generativa) e [acervo de Power BI](https://github.com/MiguelHGalvao/curso-power-bi-senai).

@@ -1,130 +1,51 @@
-# Miguel Galvão — Portfólio Profissional
+# Portfólio de Miguel Galvão
 
-> **Desenvolvedor de Software | Python, Inteligência Artificial & Data Analytics**  
-> *Conectando tecnologia, inteligência artificial e visão de negócios para transformar ideias em soluções digitais.*
+Portfólio pessoal em português brasileiro. Python transforma dados editoriais e estudos de caso em um site estático para miguelgalvao.com.br. A raiz do checkout contém o index histórico. Para ver a reconstrução, sirva o diretório gerado em dist.
 
----
+## Windows · PowerShell
 
-## Sumário
+Na raiz do repositório, com Python 3.14 instalado:
 
-- [Visão Geral](#-visão-geral)
-- [Funcionalidades e Diferenciais](#-funcionalidades-e-diferenciais)
-- [Design System](#-design-system)
-- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Estrutura do Projeto](#-estrutura-do-projeto)
-- [Como Executar Localmente](#-como-executar-localmente)
-- [Deploy e Publicação](#-deploy-e-publicação)
-- [Contato](#-contato)
-- [Licença](#-licença)
-
----
-
-## Visão Geral
-
-Este repositório contém a versão completa do meu **portfólio profissional**, estruturado para apresentar minha atuação na união entre **Desenvolvimento de Software (Python)**, **Inteligência Artificial (LLMs)** e **Business Intelligence & Análise de Dados**.
-
-O projeto prioriza:
-- **Design Editorial & Minimalista:** Inspirado em interfaces modernas e publicações de negócios contemporâneas.
-- **Transparência Técnica:** Apresentação real de competências e estudos de caso práticos com foco em problema x solução.
-- **Performance e Acessibilidade:** Carregamento instantâneo, código modular e responsividade integral para qualquer dispositivo.
-
----
-
-## Funcionalidades e Diferenciais
-
-- **Terminal Interativo (CLI):** Na seção principal, um widget simula um terminal Zsh interativo que permite navegar por comandos (`perfil.json`, `stack.py`, `objetivo.sh`).
-- **Arquitetura Bento Grid:** Organização modular na seção *Sobre Mim*, destacando trajetória, mentalidade de produto e princípios que orientam o trabalho.
-- **Filtro Dinâmico de Projetos:** Filtragem em tempo real entre categorias (*Todos*, *Python & IA*, *Dados & Analytics*, *Web & Games*).
-- **Modais de Estudo de Caso:** Cada projeto possui uma tela de detalhes aprofundando o **Problema de Negócio**, a **Solução Desenvolvida**, as tecnologias aplicadas e links para o código-fonte.
-- **Ação Direta de Contato:** Botão inteligente com cópia de e-mail em um clique e links integrados para redes profissionais.
-
----
-
-## Design System
-
-O projeto adota uma paleta autoral com foco em sobriedade e alto contraste:
-
-- **Fundo Primário (Grafite Escuro):** `#0B0D0F` e `#111316` (base fosca e moderna)
-- **Superfície de Cards:** `#15181C` e `#1A1D22` (bordas sutis em `#252932`)
-- **Tipografia Principal (Ivory/Off-White):** `#F2F0E9` (leitura confortável sem a agressividade do branco puro)
-- **Cor de Destaque (Âmbar Nobre):** `#C18B42` (elementos de foco, hover e badges de ação)
-- **Tipografia:** *Plus Jakarta Sans* (interface e corpo) e *JetBrains Mono* (código, terminal e metadados).
-
----
-
-## Tecnologias Utilizadas
-
-### Desenvolvimento & Interface
-- **HTML5 Semântico:** Marcação acessível e estruturada.
-- **Tailwind CSS:** Utilitários de estilização com paleta personalizada e layout responsivo.
-- **JavaScript (ES6+):** Lógica da aplicação, filtros, gerenciamento de modais e terminal interativo.
-- **Lucide Icons:** Conjunto de ícones vetoriais leves e consistentes.
-
-### Competências em Destaque nos Projetos
-- **Linguagens:** Python, JavaScript, SQL, HTML5, CSS3.
-- **Dados & BI:** Microsoft Power BI, DAX, Modelagem Dimensional (*Star Schema*), Excel.
-- **Inteligência Artificial:** Aplicações com LLMs, Engenharia de Prompt, Streamlit AI Apps.
-- **Ferramentas:** Git, GitHub, VS Code, Linux/Bash.
-
----
-
-## Estrutura do Projeto
-
-```text
-portfolio/
-├── index.html        # Estrutura completa da Single Page Application (SPA)
-├── README.md         # Documentação técnica e guia do repositório
-└── .gitignore        # Configuração de arquivos ignorados no controle de versão
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python -m app.build
+.\.venv\Scripts\python -m app.preview
 ```
 
----
+Abra http://127.0.0.1:8765/. Interrompa o servidor com Ctrl+C. Após editar um conteúdo, execute o build novamente em outro terminal e atualize a página.
 
-## Como Executar Localmente
+## Linux
 
-O projeto não exige instalação de gerenciadores de pacotes ou servidores complexos:
+```sh
+python3.14 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+python -m app.build
+python -m app.preview
+```
 
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com/MiguelHGalvao/portfolio.git
-   cd portfolio
-   ```
+## Verificar
 
-2. **Abra o arquivo diretamente:**
-   - Dê um duplo clique no arquivo `index.html`, **ou**
-   - Inicie um servidor local leve com Python:
-     ```bash
-     python -m http.server 3000
-     ```
-   - Acesse no navegador: `http://localhost:3000`
+Com o ambiente virtual ativo (`.\.venv\Scripts\Activate.ps1` no PowerShell):
 
----
+```sh
+python -m playwright install chromium
+python -m pytest -q
+ruff check app scripts tests
+ruff format --check app scripts tests
+python -m pip check
+python scripts/audit_dependencies.py
+python scripts/check_security.py
+```
 
-## Deploy e Publicação
+Em um Windows com Edge instalado, `$env:BROWSER_CHANNEL='msedge'` permite testar com o navegador local. No Linux de CI, o comando de instalação do Chromium inclui `--with-deps`.
 
-### Publicação via GitHub Pages
-1. Acesse o repositório no GitHub e vá em **Settings** > **Pages**.
-2. Em **Source**, selecione a branch `main` e a pasta `/ (root)`.
-3. Clique em **Save**. O site estará disponível em instantes no endereço:
-   `https://miguelhgalvao.github.io/portfolio/`
+## Manter
 
-### Publicação via Vercel
-1. Conecte sua conta do GitHub na plataforma da Vercel.
-2. Importe o repositório `portfolio` e confirme o deploy com as configurações padrão.
+- Edite o perfil, os cursos e a seleção manual em [content](content/). Para um estudo de caso, edite também o Markdown com o mesmo slug.
+- Use `python -m app.github` para atualizar metadados públicos antes do build. A geração funciona offline com as dependências instaladas.
+- Para gerar o artefato indexável, use `python -m app.build --production`. O build padrão produz homologação com noindex.
+- O build de hospedagem requer apenas [requirements.txt](requirements.txt). A lista de desenvolvimento fixa o conjunto usado nos testes.
 
----
-
-## Autor
-
-**Miguel Henrique da Silva Galvão**  
-*Desenvolvedor de Software | Python, IA & Data Analytics*  
-*Formado pela Fábrica de Programadores — SENAI SP*
-
-- **LinkedIn:** [linkedin.com/in/miguelhenriquegalvao/](https://www.linkedin.com/in/miguelhenriquegalvao/)
-- **GitHub:** [github.com/MiguelHGalvao](https://github.com/MiguelHGalvao)
-- **E-mail:** [miguel.galvao.hs@gmail.com](mailto:miguel.galvao.hs@gmail.com)
-
----
-
-## 📜 Licença
-
-Este projeto está disponível sob a licença [MIT](LICENSE).
+Consulte [arquitetura](docs/ARCHITECTURE.md), [guia editorial](docs/CONTENT_GUIDE.md), [design](docs/DESIGN_SYSTEM.md), [segurança](docs/SECURITY.md), [publicação e rollback](docs/DEPLOYMENT.md) e [estado de homologação](docs/STATUS.md). Licença do repositório em [LICENSE](LICENSE). As fontes têm licenças próprias junto aos arquivos.
