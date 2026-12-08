@@ -1,5 +1,39 @@
 [
   {
+    "slug": "dashboard-ssp-sp",
+    "title": "Painel de Indicadores Criminais — SSP-SP",
+    "subtitle": "Análise de dados criminais",
+    "description": "Projeto educacional de visualização de ocorrências criminais com indicadores, mapas e filtros por município.",
+    "area": "Análise de dados",
+    "status": "Atividade documentada",
+    "kind": "Projeto educacional orientado",
+    "period": "Dezembro de 2026",
+    "repo": "curso-power-bi-senai",
+    "repo_label": "Consultar material do curso",
+    "art": "ssp",
+    "image_caption": "Captura original do painel educacional fornecida por Miguel.",
+    "tech": [
+      "Power BI"
+    ],
+    "dashboard": true,
+    "role": "Implementei a maior parte do painel no contexto da proposta educacional.",
+    "credit": "SENAI SP. Proposta do professor Mateus De Sousa, apoio de Fernando Figaro e participação inicial de Johnny. Projeto educacional, não um painel oficial da SSP-SP.",
+    "indicators": [
+      {
+        "name": "Boletins de ocorrência, furtos e roubos",
+        "method": "Indicadores exibidos na base do exercício; critérios de agregação não auditados."
+      },
+      {
+        "name": "Distribuição geográfica",
+        "method": "Mapa de ocorrências, filtro de município e ranking de bairros."
+      },
+      {
+        "name": "Evolução e período do dia",
+        "method": "Visualização mensal e distribuição por período, incluindo registros sem informação."
+      }
+    ]
+  },
+  {
     "slug": "dashboard-musical",
     "title": "YouTube & Spotify",
     "subtitle": "Um catálogo, duas plataformas",

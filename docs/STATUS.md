@@ -1,6 +1,6 @@
 # Homologação · 7 de dezembro de 2026
 
-**GO para revisão local. NO-GO para a troca de produção.** A versão proposta gera 15 documentos HTML, incluindo dois estudos de caso e a página 404. O artefato padrão contém noindex e robots restritivo. Para retomar, confira `git status -sb`, execute o build padrão e abra o preview conforme o README.
+**GO para revisão local. NO-GO para a troca de produção.** A versão proposta gera 18 documentos HTML previstos, incluindo cinco estudos de caso e a página 404. O artefato padrão contém noindex e robots restritivo. Para retomar, confira `git status -sb`, execute o build padrão e abra o preview conforme o README.
 
 ## Entrega verificável
 
@@ -36,4 +36,8 @@ Miguel autoavaliou 22 competências em 07/12/2026: 3 avançadas, 5 intermediári
 
 ## Seleção editorial · 08/12/2026
 
-Participação confirmada diretamente por Miguel: SSP-SP (implementou a maior parte; proposta educacional), YouTube & Spotify, Chatte e CodeForge AI (desenvolvimento em conjunto em propostas educacionais), Finance Dashboard (desenvolvimento em conjunto com IA), Oceanic Clarity, Startup Tycoon e Encanto Moda Íntima (idealização, orientação e validação da implementação assistida por IA). SSP-SP é prioridade editorial, mas aguarda evidência do relatório e material autorizado antes de inclusão pública. Encanto permanece em avaliação, sem divulgação de material comercial; Evolua fica excluído. Bloco Paralelo apresentada como iniciativa independente, não empresa formal. Finance Dashboard e Chatte ganham estudos de caso com base nos READMEs; Startup Tycoon integra o laboratório. O build passa a gerar 17 HTMLs, sujeito à CI.
+Participação confirmada diretamente por Miguel: SSP-SP (implementou a maior parte; proposta educacional), YouTube & Spotify, Chatte e CodeForge AI (desenvolvimento em conjunto em propostas educacionais), Finance Dashboard (desenvolvimento em conjunto com IA), Oceanic Clarity, Startup Tycoon e Encanto Moda Íntima (idealização, orientação e validação da implementação assistida por IA). SSP-SP foi incorporado à homologação com captura fornecida e contexto validado pelo proprietário. Encanto permanece em avaliação, sem divulgação de material comercial; Evolua fica excluído. Bloco Paralelo apresentada como iniciativa independente, não empresa formal. Finance Dashboard e Chatte ganham estudos de caso com base nos READMEs; Startup Tycoon integra o laboratório. O build passa a gerar 17 HTMLs, sujeito à CI.
+
+## SSP-SP · 08/12/2026
+
+Captura original e arquivo PBIX fornecidos pelo proprietário. A captura comprova as visualizações; o modelo interno do PBIX não foi auditado. Valores aproximados exibidos são resultados do exercício, não estatísticas oficiais validadas. Miguel confirmou que as lacunas da base foram mantidas intencionalmente. O PBIX não é distribuído e o link aponta apenas ao material do curso. CI anterior (141b3e7) aprovada; nova revisão sujeita à CI.
