@@ -3,7 +3,7 @@
     "title": "CodeForge AI",
     "type": "Protótipo de programação",
     "period": "Novembro de 2026",
-    "description": "Estudo de assistente para dúvidas de Python, com interface Streamlit e consultas à API da Groq. O README credita o desenvolvimento a Miguel Henrique e Mateus Sousa.",
+    "description": "Estudo de assistente para dúvidas de Python, com interface Streamlit e consultas à API da Groq. O README credita o desenvolvimento a Miguel Henrique e Mateus Sousa. Projeto proposto pelo professor, desenvolvido em conjunto.",
     "repo": "codeforge_ai"
   },
   {
@@ -12,5 +12,12 @@
     "repo": "Projeto_11_Analise_Dados_Brasileirao",
     "type": "Exercício de análise",
     "period": "Setembro de 2026"
+  },
+  {
+    "title": "Startup Tycoon",
+    "type": "Experimento com auxílio de IA",
+    "period": "Novembro de 2026",
+    "description": "Simulador de gestão em Python e Pygame. Idealizei, orientei e validei a implementação assistida por IA; não representa autoria autônoma do código.",
+    "repo": "startup-tycoon"
   }
 ]

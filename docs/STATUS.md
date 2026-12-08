@@ -33,3 +33,7 @@ A branch de desenvolvimento foi enviada ao GitHub. O primeiro job identificou qu
 ## Atualização editorial
 
 Miguel autoavaliou 22 competências em 07/12/2026: 3 avançadas, 5 intermediárias, 9 básicas e 5 desconhecidas. Os níveis são autodeclarados; não incluir HTML5, CSS3, JavaScript, DAX ou Linux/Bash como competências pessoais. A próxima execução de CI deve validar esta atualização; os 12 testes anteriores referem-se ao checkpoint anterior.
+
+## Seleção editorial · 08/12/2026
+
+Participação confirmada diretamente por Miguel: SSP-SP (implementou a maior parte; proposta educacional), YouTube & Spotify, Chatte e CodeForge AI (desenvolvimento em conjunto em propostas educacionais), Finance Dashboard (desenvolvimento em conjunto com IA), Oceanic Clarity, Startup Tycoon e Encanto Moda Íntima (idealização, orientação e validação da implementação assistida por IA). SSP-SP é prioridade editorial, mas aguarda evidência do relatório e material autorizado antes de inclusão pública. Encanto permanece em avaliação, sem divulgação de material comercial; Evolua fica excluído. Bloco Paralelo apresentada como iniciativa independente, não empresa formal. Finance Dashboard e Chatte ganham estudos de caso com base nos READMEs; Startup Tycoon integra o laboratório. O build passa a gerar 17 HTMLs, sujeito à CI.

@@ -17,8 +17,8 @@
     ],
     "art": "music",
     "dashboard": true,
-    "role": "Implementei o dashboard proposto pelo professor Mateus de Sousa como atividade prática.",
-    "credit": "Proposta didática de Mateus de Sousa. Implementação creditada a Miguel Henrique no README do projeto.",
+    "role": "Desenvolvi o dashboard em conjunto, no contexto da proposta didática do professor Mateus de Sousa.",
+    "credit": "Proposta didática de Mateus de Sousa; desenvolvimento acompanhado. O README registra a implementação em nome de Miguel Henrique.",
     "indicators": [
       {
         "name": "Músicas",
@@ -35,13 +35,34 @@
     ]
   },
   {
+    "slug": "finance-dashboard",
+    "title": "Finance Dashboard",
+    "subtitle": "Análise financeira educacional",
+    "description": "Plataforma de estudo de carteiras, comparações e simulações de aportes.",
+    "area": "Análise de dados",
+    "status": "Projeto documentado",
+    "kind": "Desenvolvimento assistido por IA",
+    "period": "Projeto pessoal",
+    "repo": "finance-dashbord",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "SQLite",
+      "PostgreSQL"
+    ],
+    "art": "relief",
+    "dashboard": true,
+    "role": "Desenvolvi em conjunto com ferramentas de IA, sem atribuir a mim a autoria autônoma do código.",
+    "credit": "Projeto pessoal desenvolvido com assistência de IA."
+  },
+  {
     "slug": "oceanic-clarity",
     "title": "Oceanic Clarity",
     "subtitle": "Oceania no CIARTEC 2026",
     "description": "Mapa, pesquisa e simulação aproximam clima e desigualdade em uma experiência educativa sobre a Nova Zelândia.",
     "area": "Desenvolvimento web",
     "status": "Atividade documentada",
-    "kind": "Projeto acadêmico colaborativo",
+    "kind": "Projeto acadêmico colaborativo com auxílio de IA",
     "period": "Outubro de 2026",
     "repo": "projeto-ciartec-2026",
     "tech": [
@@ -53,7 +74,27 @@
     ],
     "art": "ocean",
     "dashboard": false,
-    "role": "Coordenei a parte técnica e implementei o aplicativo web. Na pesquisa em grupo, minha área foi economia.",
-    "credit": "Pesquisa e conteúdo da equipe CIARTEC 2026. O README do projeto registra as contribuições por área e as fontes cartográficas."
+    "role": "Idealizei, orientei e validei a implementação técnica com auxílio de IA. Na pesquisa em grupo, minha área foi economia.",
+    "credit": "Pesquisa e conteúdo da equipe CIARTEC 2026. O README do projeto registra as contribuições por área e as fontes cartográficas. A implementação contou com assistência de IA."
+  },
+  {
+    "slug": "chatte",
+    "title": "Chatte",
+    "subtitle": "Chat educacional",
+    "description": "Protótipo de mensagens com histórico local, desenvolvido durante os estudos de Python.",
+    "area": "Programação",
+    "status": "Atividade documentada",
+    "kind": "Projeto orientado",
+    "period": "Outubro de 2026",
+    "repo": "chatte",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "JSON"
+    ],
+    "art": "relief",
+    "dashboard": false,
+    "role": "Desenvolvi em conjunto no contexto da proposta educacional do professor Mateus de Sousa.",
+    "credit": "Proposta educacional de Mateus de Sousa."
   }
 ]
