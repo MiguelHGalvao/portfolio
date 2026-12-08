@@ -34,3 +34,7 @@ GitHub Pages com domínio próprio na raiz é a alternativa. Após aprovação, 
 ## Analytics opcional
 
 A configuração padrão é desativada. Se Miguel aprovar, registre o site em Cloudflare Web Analytics e escolha instalação manual. Forneça o identificador **público** do beacon, 32 dígitos hexadecimais, em CF_ANALYTICS_SITE_ID no build de produção. O gerador atualiza a CSP e a página de privacidade junto com a inclusão do script. Mantenha a injeção automática do painel desligada para evitar duplicação. Remover a variável e reconstruir desativa a integração. [Documentação do provedor](https://developers.cloudflare.com/web-analytics/get-started/)
+
+## Contato com domínio próprio
+
+Proposta: contato@miguelgalvao.com.br encaminhado ao Gmail profissional confirmado. Antes de ativar, revisar MX, SPF e DKIM existentes, validar o destino e preservar serviços já ativos. Cloudflare Email Routing recebe e encaminha; envio autenticado pelo domínio requer configuração separada. Testar a entrega antes de substituir o contato no perfil. Não alterar A, AAAA ou CNAME do site nesta etapa. [Guia oficial](https://developers.cloudflare.com/email-service/get-started/route-emails/).
