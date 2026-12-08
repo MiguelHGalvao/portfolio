@@ -53,7 +53,21 @@
     "art": "relief",
     "dashboard": true,
     "role": "Desenvolvi em conjunto com ferramentas de IA, sem atribuir a mim a autoria autônoma do código.",
-    "credit": "Projeto pessoal desenvolvido com assistência de IA."
+    "credit": "Projeto pessoal desenvolvido com assistência de IA.",
+    "indicators": [
+      {
+        "name": "Carteira",
+        "method": "Consulta e organização dos ativos registrados na aplicação."
+      },
+      {
+        "name": "Comparação",
+        "method": "Comparação de ativos conforme os dados disponíveis nos provedores."
+      },
+      {
+        "name": "Simulação de aportes",
+        "method": "Projeção educacional dependente das hipóteses informadas."
+      }
+    ]
   },
   {
     "slug": "oceanic-clarity",

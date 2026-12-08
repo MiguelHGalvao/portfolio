@@ -43,7 +43,7 @@ def test_responsive(browser_site, width, height):
         page.get_by_role("button", name="Menu").click()
     page.locator("#nav").get_by_text("Projetos").click()
     page.get_by_label("Área", exact=True).select_option("Análise de dados")
-    assert page.locator(".card:visible").count() == 1
+    assert page.locator(".card:visible").count() == 2
     page.locator("[data-query]").fill("ausente")
     assert page.get_by_role("status").first.inner_text().startswith("Nenhum")
     page.keyboard.press("Control+k")
@@ -65,7 +65,7 @@ def test_without_javascript(browser_site):
     page = browser.new_page(java_script_enabled=False, viewport={"width": 360, "height": 800})
     page.goto(url)
     page.locator("#nav").get_by_text("Projetos").click()
-    assert page.locator(".card:visible").count() == 2
+    assert page.locator(".card:visible").count() == 4
     page.locator(".card h3 a").first.click()
     assert page.get_by_role("link", name="Consultar repositório").is_visible()
     page.close()
