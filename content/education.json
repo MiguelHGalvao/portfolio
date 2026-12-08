@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Programação em Python — Fábrica de Programadores",
+    "institution": "SENAI SP",
+    "type": "Formação concluída",
+    "detail": "Formação concluída em 2026, com 260 horas de programação, lógica e resolução de problemas.",
+    "source": "certificados",
+    "hours": 260
+  },
+  {
+    "title": "Programação em Inteligência Artificial Generativa",
+    "institution": "SENAI",
+    "type": "Formação concluída",
+    "detail": "Curso independente concluído em 2026, com 40 horas de inteligência artificial generativa.",
+    "source": "certificados",
+    "hours": 40
+  },
+  {
+    "title": "Power BI",
+    "institution": "SENAI SP",
+    "type": "Formação concluída",
+    "detail": "Curso concluído em 2026, com 32 horas de Business Intelligence e visualização de dados.",
+    "source": "certificados",
+    "hours": 32
+  }
+]

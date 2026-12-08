@@ -1,0 +1,11 @@
+{% macro card(p) %}
+<article class="card" data-entry data-area="{{ p.area }}" data-status="{{ p.status }}">
+<a class="cover {{ p.art }}" href="/projetos/{{ p.slug }}/" aria-label="Estudo de caso de {{ p.title }}"><img src="/assets/images/{{ p.art }}.webp" width="900" height="520" loading="lazy" alt="{{ p.image_caption|default('Ilustração editorial de ' ~ ('um disco de vinil' if p.art == 'music' else 'curvas de relevo')) }}"></a>
+<div class="meta">{{ p.area }} <span> / </span> {{ p.period }}</div>
+<h3><a href="/projetos/{{ p.slug }}/">{{ p.title }} <span aria-hidden="true">↗</span></a></h3><p>{{ p.description }}</p></article>
+{% endmacro %}
+{% macro filters(items, search_label) %}
+<div class="filters" data-tools hidden><label>{{ search_label }}<input type="search" data-query placeholder="Digite para filtrar"></label>
+{% for field,label in [('area','Área'),('status','Status')] %}{% if items and field in items[0] %}<label>{{ label }}<select aria-label="{{ label }}" data-field="{{ field }}"><option value="">Todas as opções</option>{% for value in items|map(attribute=field)|unique %}<option>{{ value }}</option>{% endfor %}</select></label>{% endif %}{% endfor %}
+<span role="status" data-count></span></div>
+{% endmacro %}

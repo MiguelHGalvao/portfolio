@@ -1,0 +1,11 @@
+{{ filters([], 'Buscar curso ou instituição') }}
+{% for e in education %}
+<article class="record" data-entry>
+  <p class="meta">{{ e.type }}</p>
+  <h2>{{ e.title }}</h2>
+  <p>{{ e.institution }} · {{ e.detail }}</p>
+</article>
+{% endfor %}
+
+<p>Os certificados disponíveis estão reunidos no meu repositório. A coleção será complementada à medida que eu adicionar os demais documentos.</p>
+<p><a href="{{ repo_url('certificados') }}">Consultar meus certificados no GitHub ↗</a></p>

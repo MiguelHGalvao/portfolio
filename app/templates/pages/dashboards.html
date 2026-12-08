@@ -1,0 +1,10 @@
+{% for p in projects if p.dashboard %}
+<section class="case">
+  <div>{{ card(p) }}</div>
+  <div class="prose">
+    <h2>O que o painel mede</h2>
+    <dl>{% for indicator in p.indicators %}<dt>{{ indicator.name }}</dt><dd>{{ indicator.method }}</dd>{% endfor %}</dl>
+    <a class="under" href="/projetos/{{ p.slug }}/">Ler a análise →</a>
+  </div>
+</section>
+{% endfor %}

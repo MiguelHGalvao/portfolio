@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ locale }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ title }} · Miguel Galvão</title>
+<meta name="description" content="{{ description }}"><link rel="canonical" href="{{ domain }}{{ path }}">
+{% if not production or key == '404' %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta property="og:type" content="{{ 'article' if key == 'artigos-item' else 'website' }}"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="{{ title }} · Miguel Galvão"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ domain }}{{ path }}"><meta property="og:image" content="{{ domain }}/assets/images/relief.webp"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/images/mg.svg"><link rel="alternate" type="application/rss+xml" title="Artigos" href="/rss.xml">
+<link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/layout.css"><script src="/assets/js/theme.js"></script><script defer src="/assets/js/site.js"></script>
+<script type="application/ld+json">{{ {'@context':'https://schema.org','@type':'Person','name':profile.full_name,'url':domain,'sameAs':[profile.github, profile.linkedin]}|tojson }}</script></head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap bar"><a class="brand" href="/"><span class="mark" aria-hidden="true">MG</span> Miguel Galvão</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+<nav id="nav" aria-label="Principal">{% for url,label in [('/','Início'),('/sobre/','Sobre'),('/projetos/','Projetos'),('/formacao/','Formação'),('/contato/','Contato')] %}<a href="{{ url }}" {% if path==url %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+<div class="actions"><a class="icon" href="/busca/" id="open-search" aria-label="Pesquisar no portfólio"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg></a><button class="icon" id="theme" aria-label="Alternar tema" hidden><svg viewBox="0 0 24 24"><path d="M19 15a8 8 0 0 1-10-10A8.3 8.3 0 1 0 19 15Z"/></svg></button></div></div></header>
+<main id="conteudo" tabindex="-1" class="wrap">{% if key %}<nav class="crumb" aria-label="Caminho"><a href="/">Início</a> / {% if key.endswith('-item') %}<a href="/{{ key.split('-')[0] }}/">{{ key.split('-')[0]|capitalize }}</a> / {% endif %}{{ title }}</nav>{% endif %}
+{% block body %}{% endblock %}</main>
+<footer><div class="wrap"><a class="brand" href="/">Miguel Galvão</a><nav aria-label="Rodapé">{% for r in index if r.key and not r.key.endswith('-item') %}<a href="{{ r.path }}">{{ r.title }}</a>{% endfor %}</nav></div></footer>
+<dialog id="finder" aria-labelledby="finder-title"><div class="section-head"><h2 id="finder-title">Pesquisar</h2><button id="close-search" aria-label="Fechar busca">Fechar</button></div><label>Páginas, projetos e artigos<input type="search" id="quick-query"></label><p id="quick-status" role="status"></p><ul id="quick-links">{% for r in index %}<li data-text="{{ r.description }}"><a href="{{ r.path }}">{{ r.title }}</a></li>{% endfor %}</ul></dialog>
+{% if beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{ {"token":beacon}|tojson }}'></script>{% endif %}
+</body></html>

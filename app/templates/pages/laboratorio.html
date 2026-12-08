@@ -1,0 +1,1 @@
+{% for e in lab %}<article class="record"><p class="meta">{{ e.type }} / {{ e.period }}</p><h2>{{ e.title }}</h2><p>{{ e.description }}</p><a href="{{ repo_url(e.repo) }}">Abrir exercício ↗</a></article>{% endfor %}

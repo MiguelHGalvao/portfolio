@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "dashboard-ssp-sp",
+    "title": "Painel de Indicadores Criminais — SSP-SP",
+    "subtitle": "Análise de dados criminais",
+    "description": "Projeto educacional de visualização de ocorrências criminais com indicadores, mapas e filtros por município.",
+    "area": "Análise de dados",
+    "status": "Atividade documentada",
+    "kind": "Projeto educacional orientado",
+    "period": "Dezembro de 2026",
+    "repo": "curso-power-bi-senai",
+    "repo_label": "Consultar material do curso",
+    "art": "ssp",
+    "image_caption": "Captura original do painel educacional fornecida por Miguel.",
+    "tech": [
+      "Power BI"
+    ],
+    "dashboard": true,
+    "role": "Implementei a maior parte do painel no contexto da proposta educacional.",
+    "credit": "SENAI SP. Proposta do professor Mateus De Sousa, apoio de Fernando Figaro e participação inicial de Johnny. Projeto educacional, não um painel oficial da SSP-SP.",
+    "indicators": [
+      {
+        "name": "Boletins de ocorrência, furtos e roubos",
+        "method": "Indicadores exibidos na base do exercício; critérios de agregação não auditados."
+      },
+      {
+        "name": "Distribuição geográfica",
+        "method": "Mapa de ocorrências, filtro de município e ranking de bairros."
+      },
+      {
+        "name": "Evolução e período do dia",
+        "method": "Visualização mensal e distribuição por período, incluindo registros sem informação."
+      }
+    ]
+  },
+  {
+    "slug": "dashboard-musical",
+    "title": "YouTube & Spotify",
+    "subtitle": "Um catálogo, duas plataformas",
+    "description": "Uma leitura de músicas, artistas e álbuns a partir de visualizações no YouTube e reproduções no Spotify.",
+    "area": "Análise de dados",
+    "status": "Atividade documentada",
+    "kind": "Projeto orientado",
+    "period": "Novembro de 2026",
+    "repo": "Projeto_14_Dashboard_Youtube_Spotify",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Streamlit",
+      "Parquet"
+    ],
+    "art": "music",
+    "dashboard": true,
+    "role": "Desenvolvi o dashboard em conjunto, no contexto da proposta didática do professor Mateus de Sousa.",
+    "credit": "Proposta didática do professor Mateus de Sousa, com quem desenvolvi o projeto sob orientação.",
+    "indicators": [
+      {
+        "name": "Músicas",
+        "method": "Contagem das linhas no recorte de artista selecionado."
+      },
+      {
+        "name": "Visualizações",
+        "method": "Soma do campo Views do YouTube."
+      },
+      {
+        "name": "Reproduções",
+        "method": "Soma do campo Stream do Spotify."
+      }
+    ]
+  },
+  {
+    "slug": "finance-dashboard",
+    "title": "Finance Dashboard",
+    "subtitle": "Análise financeira educacional",
+    "description": "Plataforma de estudo de carteiras, comparações e simulações de aportes.",
+    "area": "Análise de dados",
+    "status": "Projeto documentado",
+    "kind": "Desenvolvimento assistido por IA",
+    "period": "Projeto pessoal",
+    "repo": "finance-dashbord",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "SQLite",
+      "PostgreSQL"
+    ],
+    "art": "relief",
+    "dashboard": true,
+    "role": "Desenvolvi em conjunto com ferramentas de IA, sem atribuir a mim a autoria autônoma do código.",
+    "credit": "Projeto pessoal desenvolvido com assistência de IA.",
+    "indicators": [
+      {
+        "name": "Carteira",
+        "method": "Consulta e organização dos ativos registrados na aplicação."
+      },
+      {
+        "name": "Comparação",
+        "method": "Comparação de ativos conforme os dados disponíveis nos provedores."
+      },
+      {
+        "name": "Simulação de aportes",
+        "method": "Projeção educacional dependente das hipóteses informadas."
+      }
+    ]
+  },
+  {
+    "slug": "oceanic-clarity",
+    "title": "Oceanic Clarity",
+    "subtitle": "Oceania no CIARTEC 2026",
+    "description": "Mapa, pesquisa e simulação aproximam clima e desigualdade em uma experiência educativa sobre a Nova Zelândia.",
+    "area": "Desenvolvimento web",
+    "status": "Atividade documentada",
+    "kind": "Projeto acadêmico colaborativo com auxílio de IA",
+    "period": "Outubro de 2026",
+    "repo": "projeto-ciartec-2026",
+    "tech": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "JSON",
+      "Python"
+    ],
+    "art": "ocean",
+    "dashboard": false,
+    "role": "Idealizei, orientei e validei a implementação técnica com auxílio de IA. Na pesquisa em grupo, minha área foi economia.",
+    "credit": "Pesquisa e conteúdo da equipe CIARTEC 2026. O README do projeto registra as contribuições por área e as fontes cartográficas. A implementação contou com assistência de IA."
+  },
+  {
+    "slug": "chatte",
+    "title": "Chatte",
+    "subtitle": "Chat educacional",
+    "description": "Protótipo de mensagens com histórico local, desenvolvido durante os estudos de Python.",
+    "area": "Programação",
+    "status": "Atividade documentada",
+    "kind": "Projeto orientado",
+    "period": "Outubro de 2026",
+    "repo": "chatte",
+    "tech": [
+      "Python",
+      "Streamlit",
+      "JSON"
+    ],
+    "art": "relief",
+    "dashboard": false,
+    "role": "Desenvolvi em conjunto no contexto da proposta educacional do professor Mateus de Sousa.",
+    "credit": "Proposta educacional de Mateus de Sousa."
+  }
+]

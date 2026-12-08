@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% from "components/cards.html" import card, filters %}
+{% block body %}
+{% if key %}<div class="page-head"><h1>{{ title }}</h1><p>{{ description }}</p></div>
+{% endif %}
+{% include 'pages/' ~ (key or 'inicio') ~ '.html' %}
+{% endblock %}

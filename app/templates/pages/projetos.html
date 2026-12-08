@@ -1,0 +1,2 @@
+{% if key=='projetos' %}{{ filters(projects,'Buscar projeto') }}{% endif %}
+<div class="cards">{% for p in projects if key=='projetos' or p.dashboard %}{{ card(p) }}{% endfor %}</div>
