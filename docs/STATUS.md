@@ -17,7 +17,7 @@
 ## Decisões para Miguel
 
 - Confirmar textos pessoais, participação independente, orientação, colaboração e uso de IA. A reconstrução deste portfólio teve assistência de IA. Não foi atribuída a Miguel como demonstração de domínio autônomo do stack.
-- Validar e-mail profissional, foto, PDF de currículo e artigos antes de publicação. O contato atual usa GitHub e LinkedIn.
+- E-mail profissional e retrato confirmados por Miguel. Validar PDF de currículo e artigos antes da publicação. O contato usa Gmail, GitHub e LinkedIn.
 - Formação principal confirmada diretamente por Miguel: Python/Fábrica de Programadores (260 h), IA Generativa independente (40 h) e Power BI (32 h), total de 332 h. Conferir datas exatas e certificados antes de publicar documentos. Excluir FGV e IFRS; certificados complementares relevantes ainda aguardam conferência.
 - Para SSP-SP, confirmar onde está o relatório, quais imagens podem ser publicadas, os indicadores e os papéis de Mateus De Sousa, Fernando Figaro e Johnny. O repositório de Power BI consultado não comprova esses itens.
 - Revisar a seleção do inventário em AUDIT.md. Obter autorização específica para materiais de terceiros e projetos comerciais.
@@ -45,3 +45,7 @@ Captura original e arquivo PBIX fornecidos pelo proprietário. A captura comprov
 ## Identidade profissional · 08/12/2026
 
 Miguel escolheu o posicionamento Programação Python | Dados e Business Intelligence e uma biografia profissional com trajetória pessoal. Atualizados o título, introdução, biografia, objetivo e momento atual. Encanto Moda Íntima fica reservado à apresentação institucional futura da Bloco Paralelo, sem estudo de caso pessoal, imagens comerciais ou link público por enquanto. Evolua permanece excluído. Sem alteração de main, DNS ou produção.
+
+## Fotografia e contato · 08/12/2026
+
+Retrato original fornecido pelo proprietário, otimizado em WebP sem metadados, exibido em Início e Sobre, não no currículo. E-mail profissional confirmado. Endereço no domínio próprio ainda não configurado; nenhuma alteração de DNS ou produção. A revisão visual e CI desta atualização seguem pendentes.

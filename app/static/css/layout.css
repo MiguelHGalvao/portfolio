@@ -434,3 +434,27 @@ dialog li {
     break-inside: avoid;
   }
 }
+
+.portrait {
+  width: min(100%, 23rem);
+  margin-inline: auto;
+}
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 65%;
+}
+.portrait-about {
+  width: min(100%, 14rem);
+  float: right;
+  margin: 0 0 1rem 1.5rem;
+}
+@media (max-width: 620px) {
+  .portrait-about {
+    float: none;
+    margin: 0 auto 1.5rem;
+  }
+}
