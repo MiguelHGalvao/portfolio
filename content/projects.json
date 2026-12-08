@@ -52,7 +52,7 @@
     "art": "music",
     "dashboard": true,
     "role": "Desenvolvi o dashboard em conjunto, no contexto da proposta didática do professor Mateus de Sousa.",
-    "credit": "Proposta didática de Mateus de Sousa; desenvolvimento acompanhado. O README registra a implementação em nome de Miguel Henrique.",
+    "credit": "Proposta didática do professor Mateus de Sousa, com quem desenvolvi o projeto sob orientação.",
     "indicators": [
       {
         "name": "Músicas",
