@@ -4,6 +4,8 @@
   <p class="meta">{{ e.type }}</p>
   <h2>{{ e.title }}</h2>
   <p>{{ e.institution }} · {{ e.detail }}</p>
-  <a href="{{ repo_url(e.source) }}">Consultar registro público ↗</a>
 </article>
 {% endfor %}
+
+<p>Os certificados disponíveis estão reunidos no meu repositório. A coleção será complementada à medida que eu adicionar os demais documentos.</p>
+<p><a href="{{ repo_url('certificados') }}">Consultar meus certificados no GitHub ↗</a></p>
